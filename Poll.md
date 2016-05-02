@@ -36,19 +36,19 @@ A poll can have one of four different states:
 If you want to start a poll you need the poll id and you can tell the bot how long the users can vote.  
 To start the poll with id 1 for 2 minutes type:
 ```
-!poll start:1 2
+!poll start 1 2
 ```
 If you don't specify the time parameter the poll we be opened for votes for 5 minutes.  
 To start the poll with id 1 for 5 minutes type:
 ```
-!poll start:1
+!poll start 1
 ```
 
 ### Abort a poll
 May you want to abort a poll.  
 To abort the poll with id 1 type:
 ```
-!poll abort:1
+!poll abort 1
 ```
 The poll is now in aborted state. To restart this poll use the restart command or reset the poll and start it later. There are no results available for aborted polls.
 
@@ -56,35 +56,42 @@ The poll is now in aborted state. To restart this poll use the restart command o
 Once you have aborted a poll you need to run the restart or reset followed by start command to reuse this poll. The restart command let you specify the time parameter. Of course, this command can also be used for finished polls to restart them.  
 To restart poll with id 1 for 2 minutes type:
 ```
-!poll restart:1 2
+!poll restart 1 2
 ```
 To restart poll with id 1 for 5 minutes type:
 ```
-!poll restart:1
+!poll restart 1
 ```
 
 ### Reset a poll
 If a poll is aborted or finished and you want to restart it you can use the reset command to reset the poll to created state. This makes sense for finished polls that needs to be started later but the results should not longer be available.  
 To reset the poll with id 1 type:
 ```
-!poll reset:1
+!poll reset 1
 ```
 
 ### Delete a poll
 If you did a mistake or you not longer need a poll you can delete it with:
 ```
-!poll delete:1
+!poll delete 1
 ```
 
 ### Get results & detailed information
 Once a poll has been finished successfully the bot will print which option has the most votes and how many percent that was. If you want to get a list of how many votes the other options got, you can use the result command.  
 To get detailed information about poll 1 type:  
 ```
-!poll result:1
+!poll result 1
 ```
+
+### Voting
+Once a poll is started the bot will call up the users to vote. That can be made by typing:
+```
+!vote 1 1
+```
+The first 1 is the id of the poll. The second 1 is the id of the option which the user wants to vote. The option id follows the order options where given by poll create command.
 
 ## Change List:
 | Date | Description |
 | -------------- | --- |
-| __2016.05.02__ | Simplify some commands by removing ':'.<br>Old Syntax is still supported. |
+| __2016.05.02__ | Simplify some commands by removing ':'.<br>Old Syntax is still supported.<br>Add !vote command Description |
 | __2016.04.29__ | First release |
