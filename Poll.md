@@ -84,4 +84,7 @@ To get detailed information about poll 1 type:
 ```
 
 ## Change List:
-`2016.04.29` - First release
+| Date | Description |
+| -------------- | --- |
+| __2016.05.02__ | Simplify some commands by removing ':'.<br>Old Syntax is still supported. |
+| __2016.04.29__ | First release |
