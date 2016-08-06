@@ -1,3 +1,3 @@
-* [[CommandCreator|CommandCreator]]
-* [[Poll|Poll]]
-* [[User Points|UserPoints]]
+* [[CommandCreator Plugin|CommandCreator]]
+* [[Poll Plugin|Poll]]
+* [[User Points Plugin|UserPoints]]
