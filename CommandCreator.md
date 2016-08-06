@@ -1,4 +1,4 @@
-# Poll Plugin
+# CommandCreator Plugin
 by Lion Haupt (SupremeVoid)
 
 ## How it works:
