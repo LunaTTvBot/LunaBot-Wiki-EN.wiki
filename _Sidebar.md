@@ -1,4 +1,4 @@
 * [[Plugins & Modules|Modules-&-Plugins]]
   * [[CommandCreator Plugin|CommandCreator]]
   * [[Poll Plugin|Poll]]
-  * [[User Points|UserPoints]]
+  * [[User Points Plugin|UserPoints]]
